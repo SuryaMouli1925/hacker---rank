@@ -1,0 +1,151 @@
+1)https://www.hackerrank.com/challenges/py-hello-world/problem?isFullScreen=true
+--------
+if __name__ == '__main__':
+    print("")
+2)https://www.hackerrank.com/challenges/py-if-else/problem?isFullScreen=true
+--------
+#!/bin/python3
+
+import math
+import os
+import random
+import re
+import sys
+
+
+
+if __name__ == '__main__':
+    n = int(input().strip())
+3)https://www.hackerrank.com/challenges/python-arithmetic-operators/problem?isFullScreen=true
+--------
+if __name__ == '__main__':
+    a = int(input())
+    b = int(input())
+4)https://www.hackerrank.com/challenges/python-division/problem?isFullScreen=true
+--------if __name__ == '__main__':
+    a = int(input())
+    b = int(input())
+5)https://www.hackerrank.com/challenges/python-loops/problem?isFullScreen=true
+--------
+if __name__ == '__main__':
+    n = int(input())
+6)https://www.hackerrank.com/challenges/write-a-function/problem?isFullScreen=true
+--------
+def is_leap(year):
+    leap = False
+    
+    # Write your logic here
+    
+    return leap
+
+year = int(input())
+7)ackerrank.com/challenges/python-print/problem?isFullScreen=true
+--------
+if __name__ == '__main__':
+    n = int(input())
+8)https://www.hackerrank.com/challenges/list-comprehensions/problem?isFullScreen=true
+--------if __name__ == '__main__':
+    x = int(input())
+    y = int(input())
+    z = int(input())
+    n = int(input())
+9)https://www.hackerrank.com/challenges/find-second-maximum-number-in-a-list/problem?isFullScreen=true
+--------
+if __name__ == '__main__':
+    n = int(input())
+    arr = map(int, input().split())
+10)https://www.hackerrank.com/challenges/nested-list/problem?isFullScreen=true
+---------
+if __name__ == '__main__':
+    for _ in range(int(input())):
+        name = input()
+        score = float(input())
+11)https://www.hackerrank.com/challenges/finding-the-percentage/problem?isFullScreen=true
+---------
+if __name__ == '__main__':
+    n = int(input())
+    student_marks = {}
+    for _ in range(n):
+        name, *line = input().split()
+        scores = list(map(float, line))
+        student_marks[name] = scores
+    query_name = input()
+12)https://www.hackerrank.com/challenges/python-lists/problem?isFullScreen=true
+---------
+if __name__ == '__main__':
+    N = int(input())
+13)https://www.hackerrank.com/challenges/defaultdict-tutorial/problem?isFullScreen=true
+---------
+
+n, m = map(int, input().split())
+
+positions = defaultdict(list)
+
+# Read Group A
+for i in range(1, n + 1):
+    word = input().strip()
+    positions[word].append(i)
+
+# Read Group B and output results
+for _ in range(m):
+    word = input().strip()
+    if word in positions:
+        print(" ".join(map(str, positions[word])))
+    else:
+        print(-1)
+13)https://www.hackerrank.com/challenges/calendar-module/submissions/code/460817583
+---------
+# Enter your code here. Read input from STDIN. Print output to STDOUT
+import calendar
+
+month, day, year = map(int, input().split())
+
+day_index = calendar.weekday(year, month, day)
+
+days = [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+]
+
+print(days[day_index])
+14)https://www.hackerrank.com/challenges/py-collections-namedtuple/submissions/code/460818039
+---------
+from collections import namedtuple
+
+n = int(input())
+Student = namedtuple('Student', input().split())
+
+print(f"{sum(int(Student(*input().split()).MARKS) for _ in range(n)) / n:.2f}")
+15)https://www.hackerrank.com/challenges/python-time-delta/problem?isFullScreen=true
+---------!/bin/python3
+
+import math
+import os
+import random
+import re
+import sys
+
+# Complete the time_delta function below.
+def time_delta(t1, t2):
+
+if __name__ == '__main__':
+    fptr = open(os.environ['OUTPUT_PATH'], 'w')
+
+    t = int(input())
+
+    for t_itr in range(t):
+        t1 = input()
+
+        t2 = input()
+
+        delta = time_delta(t1, t2)
+
+        fptr.write(delta + '\n')
+
+    fptr.close()
+16)
